@@ -1,0 +1,962 @@
+{
+  "_meta": {
+    "source_document": "data/raw/neiti_oga_2023.pdf",
+    "title": "FINAL REPORT - OIL AND GAS INDUSTRY AUDIT 2023",
+    "subtitle": "An independent report assessing and reconciling physical, process and financial flows within Nigeria's oil and gas industry",
+    "publisher": "NEITI (Nigeria Extractive Industries Transparency Initiative)",
+    "published": "September 2024",
+    "reporting_period": "2023 (with 2022 comparatives)",
+    "pdf_pages": 137,
+    "text_extractable": true,
+    "ocr_required": false,
+    "role_in_this_project": "DOMAIN GROUNDING ONLY. Aggregate audit report. Contains no transaction-level records and no fraud labels. Never a training set, never a test set, never a source of labels. See CLAUDE.md.",
+    "extraction_method": "pdfplumber text + extract_tables, anchored on table names rather than page numbers",
+    "figures_policy": "Monetary and volume figures are recorded only where the brief asked for a threshold value or where a figure IS the structural finding (e.g. a residual difference that fails to close). Field names and categories are the payload."
+  },
+  "payment_receipt_categories": {
+    "source": [
+      {
+        "anchor": "Table 7: Revenue Streams- PIA, 2021 Implementation",
+        "pdf_page": 18,
+        "continues_on": 19
+      },
+      {
+        "anchor": "Table 51: Disaggregation of Revenue Flows",
+        "pdf_page": 68,
+        "continues_on": 70,
+        "section": "5.4 Disaggregation of Revenue Flows"
+      }
+    ],
+    "table_7": {
+      "columns_present": [
+        "#",
+        "Revenue Streams",
+        "Responsible/Oversight Entities"
+      ],
+      "row_groups": [
+        "Reconciled",
+        "Unilaterally Disclosed"
+      ],
+      "reconciled": [
+        {
+          "n": 1,
+          "stream": "Proceeds from the sale of profit oil",
+          "collector": "NNPC Limited",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 2,
+          "stream": "Dividends from NLNG",
+          "collector": "NNPC Limited",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 3,
+          "stream": "Dividends from NNPC Limited",
+          "collector": "NNPC Limited",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 4,
+          "stream": "Royalty (oil)",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 5,
+          "stream": "Royalty (gas)",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 6,
+          "stream": "Signature bonus",
+          "collector": "NUPRC",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 7,
+          "stream": "Gas flare penalty",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 8,
+          "stream": "Concession rentals",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 9,
+          "stream": "NDDC 3% levy",
+          "collector": "NDDC",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 10,
+          "stream": "NCD 1% levy",
+          "collector": "NCDMB",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 11,
+          "stream": "Petroleum Profit Tax (PPT)",
+          "collector": "FIRS",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 12,
+          "stream": "Company Income Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 13,
+          "stream": "Education Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 14,
+          "stream": "Value-added Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 15,
+          "stream": "Withholding Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 16,
+          "stream": "Pay As You Earn",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 17,
+          "stream": "Capital Gains Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 18,
+          "stream": "Hydrocarbon Tax",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        }
+      ],
+      "unilaterally_disclosed": [
+        {
+          "n": 1,
+          "stream": "Decommissioning and Abandonment Fund",
+          "collector": "NUPRC",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 2,
+          "stream": "Frontier Exploration Fund",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 3,
+          "stream": "Upstream Environmental Remediation Fund",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 4,
+          "stream": "3% Host Community Development Trust Fund",
+          "collector": "NUPRC",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 6,
+          "stream": "0.5% Midstream and Downstream Gas Infrastructure Fund",
+          "collector": "NMDPRA",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 7,
+          "stream": "Police Trust Funds",
+          "collector": "FIRS",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 8,
+          "stream": "Stamp Duties",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 9,
+          "stream": "National Agency for Science and Engineering Infrastructure (NASENI)",
+          "collector": "FIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 10,
+          "stream": "Withholding Tax",
+          "collector": "SIRS",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 11,
+          "stream": "Pay As You Earn",
+          "collector": "SIRS",
+          "collector_basis": "collecting entity sits in a merged cell spanning this block of rows; assignment inferred from block boundaries, which align exactly with the entity changes"
+        },
+        {
+          "n": 12,
+          "stream": "NESS fee",
+          "collector": "FMF",
+          "collector_basis": "stated directly on this row"
+        },
+        {
+          "n": 13,
+          "stream": "Environmental Payments",
+          "collector": "FMEv/ SMEv",
+          "collector_basis": "stated directly on this row"
+        }
+      ],
+      "source_anomalies": [
+        "The 'Unilaterally Disclosed' block numbering skips 5: it runs 1,2,3,4,6,7,...,13. Recorded as printed; no row 5 exists in the table."
+      ]
+    },
+    "table_51": {
+      "columns_present": [
+        "Description",
+        "2023 US$ 000",
+        "2022 US$ 000",
+        "Change US$ 000",
+        "Change %"
+      ],
+      "flow_groupings": [
+        "Dividend Payments and Sales of Federation Crude oil and Gas (subtotal i)",
+        "PSCs / MCAs In-Kind Payments (subtotal ii)",
+        "Subtotal (A) = (i) - (ii)",
+        "Other Specific Financial Flows to the Government (NUPRC)",
+        "Subtotal (C)",
+        "Grand Total (A)+(B)+(C)"
+      ],
+      "note": "Subtotal (B) is referenced in the Grand Total formula but no (B) block is labelled in the extracted table; recorded as printed.",
+      "in_kind_vs_cash": "Table 51 separates IN-KIND payments (crude/gas used to settle royalty, concession rent and tax) from cash flows. Table 41 (pdf_page 59) breaks in-kind down by beneficiary (NUPRC: Concession Rent, Royalty Oil, Royalty Gas; FIRS: Tax Oil, Tax Gas).",
+      "revenue_stream_counts_stated_in_text": {
+        "total_streams_identified": 34,
+        "fully_reconciled": 22,
+        "unilaterally_disclosed": 10,
+        "no_payment_recorded": 2,
+        "no_payment_streams": [
+          "Domestic Gas Delivery Penalty",
+          "Environmental Remediation Fund"
+        ],
+        "source": "narrative text, section 5.4.1, pdf_page 70"
+      }
+    },
+    "absent_for_methodology": [
+      "No per-payment or per-transaction identifier anywhere in these tables - every row is a revenue stream aggregated to the year.",
+      "No payment DATE or period field finer than the reporting year, so no time axis exists for a chronological split.",
+      "No payer identity on the revenue-stream tables: Table 7 and Table 51 aggregate across all companies, so a stream cannot be tied to a payer.",
+      "No bank account, instrument or reference number, so no way to trace a flow to a settlement record.",
+      "No currency field on Table 7; Table 51 is US$-only, while section 5.5 reports dual US$/Naira. Mixed-currency handling is therefore unspecified."
+    ]
+  },
+  "reconciliation_discrepancy_structure": {
+    "importance": "This is the core structural analogue for the whole method. Table 52 carries an explicit company-disclosed vs government-disclosed vs difference triple, which is exactly the shape of errorBalanceOrig / errorBalanceDest in src/features.py.",
+    "source": [
+      {
+        "anchor": "Table 8: Reconciled and Unilateral Disclosed Revenue",
+        "pdf_page": 19
+      },
+      {
+        "anchor": "Table 52: Reconciliation of Revenue Flows",
+        "pdf_page": 71,
+        "section": "5.4.1 Reconciliation of Revenue Flows (Chapter 5)"
+      }
+    ],
+    "table_8": {
+      "columns_present": [
+        "Description",
+        "US$ Billion",
+        "%"
+      ],
+      "rows_present": [
+        "Total Revenue Streams",
+        "Reconciled Streams",
+        "Unilateral Disclosure"
+      ],
+      "does_NOT_contain": "Table 8 is only a split of total revenue into reconciled vs unilaterally disclosed. It has NO company-side column, NO government-side column and NO difference column. The brief expected the discrepancy structure here; it is in Table 52 instead."
+    },
+    "table_52": {
+      "row_axis": "revenue stream (23 stream rows plus TOTAL)",
+      "column_groups": [
+        {
+          "group": "Initial Reconciliation",
+          "printed_as": "Intital Reconciliation (typo in source)",
+          "fields": [
+            "Company US$",
+            "Government US$",
+            "Difference US$"
+          ]
+        },
+        {
+          "group": "Adjustment",
+          "fields": [
+            "Company US$",
+            "Government US$"
+          ],
+          "note": "no Difference column in the Adjustment group"
+        },
+        {
+          "group": "Final Reconciliation",
+          "printed_as": "Final Reconcilation (typo in source)",
+          "fields": [
+            "Company US$",
+            "Government US$",
+            "Difference US$"
+          ]
+        }
+      ],
+      "discrepancy_field_names": [
+        "Difference (Initial Reconciliation)",
+        "Difference (Final Reconciliation)"
+      ],
+      "semantics": {
+        "Company": "amount the paying company disclosed for that stream",
+        "Government": "amount the receiving agency disclosed for that stream",
+        "Difference": "Company minus Government; signed, negative allowed",
+        "Adjustment": "correction applied to either side during the reconciliation workshop, before the final position"
+      },
+      "structural_findings": [
+        "Differences are SIGNED - both positive and negative values appear, so the field behaves like a residual and not an absolute error.",
+        "Initial differences are large and then largely adjusted away; the audit trail of what moved is the Adjustment group.",
+        "Final differences do NOT all close to zero. Small residuals remain on several streams and the TOTAL row shows a non-zero final difference of -2,713,412 US$. A residual that survives adjustment is the closest thing in this report to an unexplained gap, and is the direct analogue of a non-zero balance-error feature.",
+        "Rows with no activity (e.g. Signature Bonus) carry dashes rather than zeros, so absent and zero are not distinguished."
+      ],
+      "stream_rows_present": [
+        "Royalty (Oil)",
+        "Royalty (Gas)",
+        "Signature Bonus",
+        "Gas Flare Penalty",
+        "Concession Rental",
+        "License Fees",
+        "Transportation Fees",
+        "Petroleum Profit Tax",
+        "Company Income Tax",
+        "Education Tax",
+        "Capital Gain Tax",
+        "NDDC",
+        "NCD",
+        "Value Added Tax",
+        "NESS",
+        "WHT- FIRS",
+        "WHT- State",
+        "PAYE_ FIRS",
+        "PAYE:- State",
+        "EIA Payment",
+        "Environmental Monitoring & Evaluation Payment",
+        "Hydrocarbon Tax",
+        "Stamp Duty"
+      ],
+      "internal_inconsistency": "Narrative on pdf_page 70 states 22 streams fully reconciled; Table 6 states 24 reconciled revenue streams. Table 52 lists 23 stream rows. The three counts do not agree. Recorded as observed - not resolved here."
+    },
+    "maps_to_features": {
+      "errorBalanceOrig / errorBalanceDest": "Table 52's Difference columns are the same quantity: one party's declared amount minus the other's recorded amount.",
+      "note": "The analogy is structural, not numerical. Table 52 is aggregated per revenue stream per year; the features operate per transaction. No metric may be computed against these figures."
+    },
+    "absent_for_methodology": [
+      "Aggregation level is stream-x-year, so there is exactly one row per stream. There is no per-transaction residual to rank.",
+      "No company breakdown within Table 52: the Company column is summed across all payers, so a difference cannot be attributed to a payer.",
+      "No reason or category attached to any difference - the report gives no field explaining WHY a residual exists.",
+      "No timing or cut-off date per row, so timing-difference versus genuine shortfall cannot be distinguished from the table alone.",
+      "No opening/closing balance fields, so the double-entry closure test in add_balance_errors has no direct counterpart: only the difference is published, not the positions it was derived from."
+    ]
+  },
+  "reconciling_entities": {
+    "source": [
+      {
+        "anchor": "Table 10: Reconciled Companies",
+        "pdf_page": 20,
+        "continues_to": 23
+      },
+      {
+        "anchor": "Table 11: Unreconciled Companies",
+        "pdf_page": 23,
+        "continues_to": 24
+      },
+      {
+        "anchor": "Table 12: Government Entities Covered in the Report",
+        "pdf_page": 24
+      },
+      {
+        "anchor": "Table 13: Other Related Entities Covered in the Report",
+        "pdf_page": 24
+      },
+      {
+        "anchor": "Table 9: Reconciled and Unreconciled Companies",
+        "pdf_page": 20,
+        "note": "summary counts"
+      }
+    ],
+    "table_10_reconciled_companies": {
+      "columns_present": [
+        "#",
+        "Description",
+        "Payment US$",
+        "% of Contribution",
+        "Material US$",
+        "Non-Material US$"
+      ],
+      "count": 62,
+      "entity_tag": "company",
+      "note": "Full 62-name list is in the PDF at pdf_page 20-23. Names are not reproduced in bulk here: the schema records structure, and the report remains the source of record.",
+      "examples_verbatim": [
+        "Aiteo Eastern E&P Co Ltd",
+        "All Grace Energy Limited",
+        "Amni International Petroleum Ltd",
+        "Total Exploration & Production Nigeria Ltd",
+        "Waltersmith Petroman Oil Ltd."
+      ],
+      "materiality_split_is_a_column": "Material vs Non-Material is carried per company as two separate amount columns rather than a flag."
+    },
+    "table_11_unreconciled_companies": {
+      "columns_present": [
+        "#",
+        "Covered Companies",
+        "Payment (US$)",
+        "Rationale for non-participation"
+      ],
+      "count": 16,
+      "entity_tag": "company",
+      "rationale_vocabulary_verbatim": [
+        "No production and Payment",
+        "Non-Responsive",
+        "License Revoked",
+        "Contract Terminated",
+        "Below Materiality Threshold",
+        "No production but payment for VAT & WHT"
+      ],
+      "why_this_matters": "This is the report's own taxonomy for an entity that appears in the data but cannot be reconciled. 'Non-Responsive' and 'License Revoked' entities that nonetheless recorded payments are the closest published analogue to the ghost-destination concept: value moved, but the counterparty has no verifiable operating position. Six of the sixteen recorded payments totalling US$107.63 million despite not participating."
+    },
+    "table_12_government_entities": {
+      "columns_present": [
+        "Category",
+        "Description"
+      ],
+      "categories": {
+        "Revenue Generating Agencies (RGA)": [
+          "Federal Inland Revenue Service (FIRS)",
+          "Nigerian Upstream Petroleum Regulatory Commission (NUPRC)",
+          "Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA)",
+          "Niger Delta Development Commission (NDDC)",
+          "Federal Ministry of Finance, Budget and National Planning",
+          "Nigerian Content Development and Monitoring Board (NCDMB)"
+        ],
+        "Other Government Entities": [
+          "Central Bank of Nigeria (CBN)",
+          "Office of the Accountant-General of the Federation (OAGF)",
+          "Federal Ministry of Environment (FMEv)",
+          "National Oil Spill Detection and Response Agency (NOSDRA)",
+          "Hydrocarbon Pollution Remediation Project (HYPREP)",
+          "National Environmental Standards and Regulations Enforcement Agency (NESREA)"
+        ],
+        "Bilateral Authorities": [
+          "Nigeria Sao-Tome Joint Development Authority"
+        ]
+      },
+      "entity_tag": "government-agency"
+    },
+    "table_13_other_related_entities": {
+      "columns_present": [
+        "Category",
+        "Description"
+      ],
+      "entries": [
+        {
+          "category": "State-Owned Enterprise (SOE)",
+          "name": "Nigerian National Petroleum Company Limited",
+          "entity_tag": "other"
+        },
+        {
+          "category": "Midstream Gas Company",
+          "name": "Nigeria Liquified Natural Gas (NLNG) Limited",
+          "entity_tag": "other"
+        }
+      ]
+    },
+    "collecting_agencies_referenced": [
+      {
+        "name": "NUPRC",
+        "tag": "government-agency",
+        "role": "upstream regulator; royalties, rents, bonuses, flare penalties"
+      },
+      {
+        "name": "FIRS",
+        "tag": "government-agency",
+        "role": "federal tax authority"
+      },
+      {
+        "name": "NMDPRA",
+        "tag": "government-agency",
+        "role": "midstream/downstream regulator; collects the 0.5% Gas Infrastructure Fund. THIS PROJECT'S DEPLOYMENT TARGET."
+      },
+      {
+        "name": "NNPC Limited",
+        "tag": "other",
+        "role": "state-owned operator; remits sales proceeds and dividends"
+      },
+      {
+        "name": "OAGF",
+        "tag": "government-agency",
+        "role": "Accountant-General; federation account custody"
+      },
+      {
+        "name": "NDDC",
+        "tag": "government-agency",
+        "role": "3% levy"
+      },
+      {
+        "name": "NCDMB",
+        "tag": "government-agency",
+        "role": "1% NCD levy"
+      },
+      {
+        "name": "SIRS",
+        "tag": "government-agency",
+        "role": "State Internal Revenue Service; state WHT and PAYE"
+      },
+      {
+        "name": "FMF",
+        "tag": "government-agency",
+        "role": "Federal Ministry of Finance; NESS fee"
+      },
+      {
+        "name": "CBN",
+        "tag": "government-agency",
+        "role": "central bank"
+      }
+    ],
+    "internal_inconsistency": "Table 6 reports Un-Reconciled Companies as 1 (In Production) and 15 (Not in Production); Table 9 reports 2 and 14 for the same categories. Narrative text on pdf_page 20 says one company did not respond, while Table 11 lists three entities as 'Non-Responsive'. Recorded as observed - the report is not self-consistent on these counts.",
+    "absent_for_methodology": [
+      "No entity identifier of any kind - no TIN, licence number or registry ID. Entities are matched by name string only, and the same operator appears under varying forms (e.g. 'Total Exploration & Production Nigeria Ltd' and 'Total Upstream' as separate rows).",
+      "No counterparty PAIRS: the report lists payers and collectors separately but never publishes a payer-to-collector edge, so no transaction graph can be built and nothing analogous to orphan_destinations or ghost_destinations can be computed.",
+      "No outflow history for any entity, so 'receives but never sends' is not testable from this report.",
+      "Table 11 gives a rationale but no date, so an entity's status cannot be tracked over time."
+    ]
+  },
+  "thresholds": {
+    "source": [
+      {
+        "anchor": "Table 6: Materiality Threshold and Assessment: Company and Revenue Streams Levels",
+        "pdf_page": 18,
+        "section": "1.6 Materiality of the Report (Chapter 1)"
+      },
+      {
+        "anchor": "narrative, section 1.6.2 Covered Companies",
+        "pdf_page": 20
+      }
+    ],
+    "table_6": {
+      "columns_present": [
+        "Level",
+        "Parameters",
+        "Outcomes / Reconciliation Status: Description",
+        "No",
+        "Amount (US$ Billion)",
+        "% of Total Revenue"
+      ],
+      "levels": [
+        {
+          "level": "Company",
+          "threshold_parameter_verbatim": "0.5% to the total payment",
+          "threshold_value": 0.005,
+          "threshold_basis": "share of total payment",
+          "outcome_categories": [
+            "Reconciled Companies",
+            "Un-Reconciled Companies (In Production)",
+            "Un-Reconciled Companies (Not in Production)",
+            "Total"
+          ]
+        },
+        {
+          "level": "Revenue Stream",
+          "threshold_parameter_verbatim": "NSWG Decision",
+          "threshold_value": null,
+          "threshold_basis": "qualitative - set by the NEITI National Stakeholder Working Group, no numeric value published in this table",
+          "outcome_categories": [
+            "Reconciled Revenue",
+            "Unilateral Disclosed Revenue",
+            "Total"
+          ]
+        }
+      ]
+    },
+    "threshold_history": {
+      "current": 0.005,
+      "previous": 0.015,
+      "statement_verbatim": "the audit identified twenty-nine (29) material companies, with the materiality threshold revised to 0.5% from 1.5%",
+      "source": "narrative, pdf_page 20",
+      "implication": "The threshold is periodically revised, so any feature keyed to it must treat it as a versioned, dated parameter rather than a constant."
+    },
+    "additional_streams_brought_into_scope_by_materiality_review": [
+      "Stamp Duties collected in the sector from the companies",
+      "Decommissioning and Abandonment Fund (administered by NUPRC)",
+      "Host Community Development Trust Fund",
+      "0.5% Midstream and Downstream Gas Infrastructure Fund",
+      "Frontier Exploration Fund",
+      "Upstream Environmental Remediation Fund"
+    ],
+    "maps_to_features": {
+      "structuring_score": "src/features.py currently defaults to a 200,000 threshold, which is PaySim's internal transfer limit and has NO authority here. The real analogue is the materiality threshold: 0.5% of total payment at company level. Note the difference in kind - materiality is a RELATIVE threshold (a share of a total that is only known after the fact), not an absolute currency amount. structuring_score as written takes an absolute threshold, so it cannot be pointed at this figure without being reformulated to compare a payment against a period total.",
+      "caveat": "Materiality is an audit-scoping threshold, not a disclosure threshold an actor has a motive to stay under. Structuring behaviour would be aimed at whatever triggers mandatory disclosure, tender or approval - this report does not publish those thresholds."
+    },
+    "absent_for_methodology": [
+      "No mandatory-disclosure, tender or board-approval threshold is published anywhere in the report, and those - not materiality - are what a structuring feature should key on.",
+      "No absolute currency threshold at all: the company-level figure is a percentage, so it cannot be applied to a single payment in isolation.",
+      "No per-stream numeric threshold - the revenue-stream level is recorded only as 'NSWG Decision'.",
+      "No effective dates for either the current 0.5% or the prior 1.5%, so the versioning cannot be reconstructed from this document."
+    ]
+  },
+  "outstanding_unremitted_amounts": {
+    "concept": "The auditors' own version of 'money that should have arrived but did not' - the nearest published analogue to a ghost or unremitted flow.",
+    "source": [
+      {
+        "anchor": "5.5. Outstanding Liabilities",
+        "pdf_page": 72,
+        "note": "the liability table in this section is UNNUMBERED"
+      },
+      {
+        "anchor": "Table 42: Cash Call Liabilities",
+        "pdf_page": 59,
+        "section": "3.3.2.5.2 Cash Call Liability and Related Statutory Payments"
+      },
+      {
+        "anchor": "Table 43: NNPC Limited Outstanding Liabilities",
+        "pdf_page": 60
+      },
+      {
+        "anchor": "Appendix 11: Financial Liabilities",
+        "status": "REFERENCED BUT NOT PRESENT - see absent_for_methodology"
+      }
+    ],
+    "section_5_5_liability_types": {
+      "columns_present": [
+        "Description",
+        "US $",
+        "N (Naira)"
+      ],
+      "by_agency": {
+        "NUPRC": [
+          "Royalty Oil",
+          "Royalty Gas",
+          "Royalty Gas (Naira)",
+          "Gas Flare",
+          "Rent"
+        ],
+        "FIRS": [
+          "PPT",
+          "CIT",
+          "EDT",
+          "VAT",
+          "WHT",
+          "LRP"
+        ]
+      },
+      "structural_findings": [
+        "Dual currency: liabilities are reported in both US$ and Naira, and 'Royalty Gas' appears twice - once in US$ and once as 'Royalty Gas (Naira)'. A per-transaction pipeline would need an explicit currency dimension rather than a single amount column.",
+        "MISMATCHED CUT-OFF DATES: the NUPRC block is stated 'As at 31st August 2024' and the FIRS block 'As at 30th June 2024'. Two agencies' positions are summed across different as-at dates. This is a timing-difference problem visible in the published totals, and it is exactly the kind of gap that a naive reconciliation would misread as a shortfall."
+      ]
+    },
+    "table_42_cash_call_liabilities": {
+      "columns_present": [
+        "Description",
+        "2023 US$ Million",
+        "2022 US$ Million",
+        "Change US$ Million",
+        "Change %"
+      ],
+      "liability_types": [
+        "Cash Call Liabilities"
+      ],
+      "note": "single line item; no disaggregation by joint-venture partner"
+    },
+    "table_43_nnpc_outstanding_liabilities": {
+      "columns_present": [
+        "Description",
+        "2023 US$' Million",
+        "2022 US$' Million",
+        "Change US$' Million",
+        "Change %"
+      ],
+      "liability_types": [
+        "Companies Income Tax",
+        "Education Tax",
+        "NASENI",
+        "Police Trust Levy"
+      ],
+      "disputed_status_narrative": "The report records that NNPC Limited asserted positions which the collecting agencies had not confirmed: 'NNPC Limited claimed that reconciliation is ongoing with the NUPRC ... However, NUPRC is yet to confirm this position' and, for the tax liabilities, 'FIRS is yet to confirm this position'. An unconfirmed assertion by one party is a distinct state from an agreed liability, and the report carries it only as prose."
+    },
+    "absent_for_methodology": [
+      "APPENDIX 11 (Financial Liabilities) IS NOT IN THIS PDF. It is listed on the contents page (pdf_page 7) but the document ends at section 9.4 on pdf_page 136 with no appendix content. The per-liability detail the methodology would want is published separately.",
+      "No ageing buckets - liabilities are given as a single balance per type, with no indication of how long each has been outstanding.",
+      "No 'disputed' or 'confirmed' FLAG: the fact that NUPRC and FIRS had not confirmed NNPC Limited's position exists only in narrative prose, not as a structured field.",
+      "No due date or statutory deadline per liability, so lateness cannot be computed.",
+      "No per-company breakdown in section 5.5 - amounts are aggregated by collecting agency, not by debtor.",
+      "The unnumbered table in 5.5 has no table number, so it cannot be cited by anchor the way the rest of the report can."
+    ]
+  },
+  "auditor_flagged_discrepancy_types": {
+    "concept": "The auditors' own taxonomy of problems. These are the real-world analogues of the fraud/ghost labels PaySim supplies synthetically - though note they are findings about PROCESS and DISCLOSURE, not determinations that any transaction was fraudulent.",
+    "source": [
+      {
+        "anchor": "9.3. Observations, Finding and Recommendations",
+        "pdf_page": 122,
+        "chapter": 9
+      },
+      {
+        "anchor": "Table 84: Observations and Recommendations for 2022-2023 Extractive Reporting",
+        "pdf_page": 123,
+        "continues_to": 134
+      },
+      {
+        "anchor": "Table 15: Interpretation of IA's Impact Rating of the Observations",
+        "pdf_page": 8,
+        "note": "rating key"
+      }
+    ],
+    "table_84": {
+      "columns_present": [
+        "#",
+        "Observations/ Findings",
+        "Implications",
+        "Responsibility",
+        "Entity's Response",
+        "Recommendations"
+      ],
+      "implications_sub_structure": [
+        "Non-compliance with sections ... of the PIA, 2021 (statutory citation)",
+        "Impact:",
+        "Rating:",
+        "Interpretation:",
+        "Priority:"
+      ],
+      "controlled_vocabularies_observed": {
+        "Rating": [
+          "Non-Compliance",
+          "Partial Compliance"
+        ],
+        "Interpretation": [
+          "Not Favourable",
+          "Tolerance"
+        ],
+        "Priority": [
+          "High and immediately",
+          "Medium but immediately"
+        ]
+      },
+      "observation_count": 12,
+      "observation_topics_verbatim": [
+        {
+          "n": 1,
+          "topic": "Acreage Management",
+          "pdf_page": 123
+        },
+        {
+          "n": 2,
+          "topic": "License (Register of Licenses not publicly disclosed)",
+          "pdf_page": 123
+        },
+        {
+          "n": 3,
+          "topic": "Decommissioning and Abandonment Plan / Fund not established within statutory window",
+          "pdf_page": 125
+        },
+        {
+          "n": 4,
+          "topic": "Remediation Fund (Upstream Environmental Remediation Fund)",
+          "pdf_page": 125
+        },
+        {
+          "n": 5,
+          "topic": "Production records not updated against company signed-off reports, leading to mismatch",
+          "pdf_page": 127
+        },
+        {
+          "n": 6,
+          "topic": "NUPRC Revenue Reporting",
+          "pdf_page": 128
+        },
+        {
+          "n": 7,
+          "topic": "Register of License (NMDPRA registries)",
+          "pdf_page": 128
+        },
+        {
+          "n": 8,
+          "topic": "Pricing and tariff framework for natural gas and products",
+          "pdf_page": 130
+        },
+        {
+          "n": 9,
+          "topic": "Cases of Petroleum Products Losses arising from Pipeline breaks, theft and sabotage",
+          "pdf_page": 131
+        },
+        {
+          "n": 10,
+          "topic": "Valuation (Product Importation, NNPC Limited)",
+          "pdf_page": 132
+        },
+        {
+          "n": 11,
+          "topic": "Crude Oil and Gas Production, Lifting and utilisation",
+          "pdf_page": 133
+        },
+        {
+          "n": 12,
+          "topic": "NNPCL Revenue Reporting",
+          "pdf_page": 134
+        }
+      ]
+    },
+    "recurring_discrepancy_categories": [
+      {
+        "category": "two-party quantity mismatch",
+        "evidence_verbatim": "2022: NMDPRA (3.29 billion litres); NNPC Ltd (6.27 billion litres)",
+        "pdf_page": 133,
+        "analogue": "the same physical flow reported at two very different volumes by regulator and operator - the volumetric equivalent of a non-zero balance error"
+      },
+      {
+        "category": "internal system-to-system reconciliation failure",
+        "evidence_verbatim": "difficulty in reconciling the NUIMS lifting record with the NTL lifting and sales record",
+        "pdf_page": 133,
+        "analogue": "one organisation's two systems disagree about the same lifting; a reconciliation gap with no external counterparty"
+      },
+      {
+        "category": "payment into non-designated account",
+        "evidence_verbatim": "Payment by companies into ... non-designated revenue collection account ... distorts end-to-end [traceability]",
+        "pdf_page": 128,
+        "analogue": "funds arriving somewhere other than the recorded destination - the closest published parallel to the ghost-destination signal"
+      },
+      {
+        "category": "non-disaggregation preventing reconciliation",
+        "evidence_verbatim": "Non-disaggregation of revenue across owners of crude leads ... difficulty in reconciliation",
+        "pdf_page": 134,
+        "analogue": "aggregation itself is the finding: without per-owner detail no reconciliation is possible. This is the report's own statement of why transaction-level data is needed."
+      },
+      {
+        "category": "non-response / non-submission of data",
+        "evidence_verbatim": "Non-Responsive",
+        "pdf_page": 23,
+        "analogue": "an entity in the population that supplies no data; missingness as a signal rather than a nuisance"
+      },
+      {
+        "category": "unconfirmed / disputed liability position",
+        "evidence_verbatim": "NUPRC is yet to confirm this position",
+        "pdf_page": 60,
+        "analogue": "one party asserts a settlement the other has not accepted"
+      },
+      {
+        "category": "non-disclosure of statutory registers",
+        "evidence_verbatim": "have not publicly disclosed Register of Licenses",
+        "pdf_page": 123,
+        "analogue": "the reference data needed to validate a counterparty is not available, so entity verification cannot be automated"
+      },
+      {
+        "category": "under-recovery on product importation",
+        "evidence_verbatim": "under recovery",
+        "pdf_pages": [
+          9,
+          84,
+          94,
+          109,
+          114,
+          120
+        ],
+        "analogue": "value delivered exceeds value recovered - a structural shortfall"
+      },
+      {
+        "category": "physical losses: pipeline breaks, theft and sabotage",
+        "pdf_page": 131,
+        "analogue": "volume that leaves one point and never arrives - the physical-flow counterpart of a ghost transaction"
+      },
+      {
+        "category": "statutory fund not established or not funded",
+        "pdf_pages": [
+          125,
+          126
+        ],
+        "analogue": "an expected inflow that never occurred at all; absence of a record rather than a wrong record"
+      }
+    ],
+    "important_caveat": "These are compliance and process findings against the PIA 2021. None is a determination of fraud, and none is attached to an individual transaction. They justify WHICH behaviours are worth detecting. They are not labels and must never be used as such.",
+    "absent_for_methodology": [
+      "No structured severity SCORE - Rating, Interpretation and Priority are short free-text phrases with only two observed values each, not an ordinal scale.",
+      "No linkage from any observation to the specific transactions, companies or streams affected: 'Responsibility' names an agency, not a record set.",
+      "No quantification of most findings - the majority state a compliance failure with no associated amount.",
+      "No dates - observations carry no detection date or period, so nothing can be aligned to a time axis.",
+      "No unique observation ID stable across report years, so the same recurring finding cannot be tracked between editions."
+    ]
+  },
+  "granular_payment_records": {
+    "source": [
+      {
+        "anchor": "Appendix 8: Payments Project Level Reporting",
+        "status": "REFERENCED BUT NOT PRESENT IN THIS PDF",
+        "referenced_at": [
+          {
+            "pdf_page": 7,
+            "context": "List of Appendix, item 8"
+          },
+          {
+            "pdf_page": 70,
+            "context": "cross-reference at the end of section 5.4.1: 'See Appendix 8 Payments Project Level Reporting.'"
+          }
+        ]
+      }
+    ],
+    "availability": {
+      "present_in_pdf": false,
+      "evidence": "The string 'Payments Project Level' occurs only on pdf_page 7 (the contents list) and pdf_page 70 (a cross-reference). The document is 137 pages and ends with section 9.4 'Key Reform Issues'. No appendix content of any kind appears. All 15 listed appendices are published separately from this Final Report file.",
+      "consequence": "The most granular payment structure in the NEITI reporting chain could NOT be inspected from this file. Its column structure and granularity are therefore UNKNOWN and are not guessed at here."
+    },
+    "granularity_of_what_IS_available": {
+      "finest_level_in_this_pdf": "company x revenue-stream x year - Table 10 gives a total payment per company, Table 52 gives company-side and government-side amounts per revenue stream. There is no table crossing the two, so even company-by-stream is unavailable.",
+      "implication": "'Project level' in EITI reporting normally means payments attributed to a named project or licence, which would be one level finer than anything in this file - but still an aggregation, not a payment instrument. Even Appendix 8 is unlikely to be transaction-level."
+    },
+    "where_a_real_pipeline_would_attach": {
+      "not_this_report": "Nothing in this document can carry a per-payment feature pipeline. The attachment point is NMDPRA's own reconciliation records - the project's stated deployment target - not the published audit.",
+      "minimum_fields_a_pipeline_needs": [
+        "payment or record identifier",
+        "payment date or period finer than a year",
+        "payer identity with a stable ID (not a name string)",
+        "collecting entity identity",
+        "revenue stream / payment type",
+        "amount and explicit currency",
+        "company-declared amount and government-recorded amount as separate fields, so a residual can be computed per record",
+        "settlement or bank reference, to test whether funds reached the designated account"
+      ],
+      "which_of_those_this_report_has": [
+        "revenue stream / payment type",
+        "collecting entity (at stream level, partly via merged cells)",
+        "amount (aggregated; currency mostly implicit US$)",
+        "company-declared and government-recorded amounts, but only aggregated per stream per year (Table 52)"
+      ],
+      "which_are_absent_entirely": [
+        "payment identifier",
+        "date or sub-annual period",
+        "payer ID",
+        "settlement / bank reference",
+        "per-record residual"
+      ]
+    },
+    "absent_for_methodology": [
+      "Appendix 8 itself is absent from this file, so its schema is unknown.",
+      "No transaction-level or instrument-level record exists anywhere in the published Final Report.",
+      "Without a date field finer than the reporting year, the time-based split that CLAUDE.md mandates cannot be constructed from NEITI data.",
+      "Without payer-to-collector edges, the ghost/orphan destination features have no counterpart here.",
+      "Velocity features require repeated observations of the same entity within a window; with one row per entity per year, no window exists."
+    ]
+  }
+}

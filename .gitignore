@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------
+# Data: nothing under data/ is ever committed.
+# Only the empty-directory markers are tracked so the folder
+# structure survives a fresh clone.
+# ---------------------------------------------------------------
+data/*
+!data/raw/
+!data/processed/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Exception: derived NEITI structure metadata, not data. Notebook 06 reads it
+# and reports/REPORT.md cites it, so a fresh clone needs it. Contains table
+# structures, public agency names and one published threshold value - no
+# transaction records and no figures beyond that.
+!data/processed/neiti_schema.json
+
+# Safety net: catches source data if it ever lands outside data/.
+# Source files live in data/raw/ (see README).
+paysim.csv
+/*.pdf
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------------------------------------------
+# Environments
+# ---------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------------------------------------------------------------
+# Notebooks
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+notebooks/*-checkpoint.ipynb
+
+# ---------------------------------------------------------------
+# Tooling / editors / OS
+# ---------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------
+# Secrets
+# ---------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
