@@ -44,6 +44,10 @@ MODEL_CACHE = MODELDIR / "ablated_models_v2.joblib"
 #: instead of silently falling back to the rule. See src/export_detector.py.
 MODEL_SHIPPED = ROOT / "models" / "detector.joblib"
 
+#: Fabricated file offered when there is nothing to upload, so a deployed copy
+#: is not a dead end. Not PaySim and not labelled. See samples/README.md.
+SAMPLE_FILE = ROOT / "samples" / "sample_transactions.csv"
+
 #: Excluded from scoring. These are the PaySim generator artefact - see module
 #: docstring. Keeping them would inflate every number the app displays.
 ARTEFACT_COLS = ["is_full_drain", "amount_to_oldbalance_ratio"]
@@ -235,7 +239,9 @@ uploaded = st.file_uploader(
     help="Required columns: " + ", ".join(REQUIRED_COLUMNS),
 )
 
-if uploaded is None:
+if uploaded is not None:
+    source_bytes, source_label = uploaded.getvalue(), uploaded.name
+else:
     st.info(
         "Upload a CSV to begin. Expected columns:\n\n"
         + "\n".join(f"- `{c}`" for c in REQUIRED_COLUMNS)
@@ -243,10 +249,27 @@ if uploaded is None:
         "retrospective metrics, never for scoring. Real reconciliation data will "
         "not have it, which is why the method works without labels."
     )
-    st.stop()
+    if not SAMPLE_FILE.exists():
+        st.stop()
+
+    # Nothing to upload is the commonest way a visitor meets this app, so it
+    # offers the bundled file rather than leaving them at a dead end.
+    if st.button("Score the bundled sample", type="primary"):
+        st.session_state["use_sample"] = True
+    if not st.session_state.get("use_sample"):
+        st.caption(
+            f"`{SAMPLE_FILE.name}` is fabricated, not PaySim, and carries no "
+            "labels. See `samples/README.md`."
+        )
+        st.stop()
+
+    source_bytes, source_label = SAMPLE_FILE.read_bytes(), SAMPLE_FILE.name
+    st.caption(f"Scoring the bundled sample, `{source_label}`. It is fabricated "
+               "rather than drawn from PaySim, and carries no labels, so the "
+               "retrospective panel below stays hidden.")
 
 with st.spinner("Building features and scoring…"):
-    result = score_upload(uploaded.getvalue(), model_name or "rule")
+    result = score_upload(source_bytes, model_name or "rule")
 
 if "error" in result:
     st.error(result["error"])
