@@ -104,6 +104,14 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+`requirements.txt` is the app's runtime set, pinned because `models/detector.joblib`
+is a pickled estimator and those do not reliably unpickle across library versions. To
+rerun the notebooks or the tests, install the extras as well:
+
+```bash
+pip install -r requirements-dev.txt
+```
+
 ## Data setup
 
 Source files are not committed. Place them as:
@@ -139,11 +147,30 @@ What it does:
   the rule's exact condition decomposition, the auditor-verifiable path.
 - Slider for queue depth `k`. In deployment this is a capacity decision, not a metric one.
 
-The model cache is produced by notebook 05 at
-`data/processed/models/ablated_models_v2.joblib`. Without it the app runs rule-only, which needs
-no fitting at all.
+The app looks for a detector in two places, in order:
+
+1. `data/processed/models/ablated_models_v2.joblib`, the full cache produced by notebook 05.
+   It holds every fitted model and is gitignored, so it exists only on a machine that has run
+   the notebook.
+2. `models/detector.joblib`, the tracked XGBoost-only export. Regenerate it with
+   `python -m src.export_detector`.
+
+Both hold the same fitted XGBoost, so a local run and a deployed one score identically. With
+neither present the app runs rule-only, which needs no fitting at all.
 
 Flags are investigative leads, not verdicts, and the app states this on screen.
+
+## Deployment
+
+The app deploys to [Streamlit Community Cloud](https://share.streamlit.io) straight from this
+repository: point it at `main` and `app.py`, and it installs `requirements.txt` and serves the
+review queue. `models/detector.joblib` is tracked precisely so a hosted copy runs the real
+detector rather than falling back to the rule.
+
+One caveat worth knowing before sharing a link. Feature building is vectorised but holds the
+whole upload in memory, and the app accepts files up to Streamlit's 200 MB default. A hosted
+instance on a free tier has far less headroom than a workstation, so a large upload can exhaust
+it. Lower `MAX_ROWS` in `app.py` if the deployed copy needs a hard ceiling.
 
 ## Conventions
 

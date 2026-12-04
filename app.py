@@ -35,7 +35,14 @@ from src import features as F          # noqa: E402
 from src import models as M            # noqa: E402
 
 MODELDIR = ROOT / "data" / "processed" / "models"
+
+#: Full cache from notebook 05, every fitted model. Gitignored, so it exists
+#: only on a machine that has run the notebook. Preferred when present.
 MODEL_CACHE = MODELDIR / "ablated_models_v2.joblib"
+
+#: XGBoost-only export, tracked so a deployed copy still has a detector
+#: instead of silently falling back to the rule. See src/export_detector.py.
+MODEL_SHIPPED = ROOT / "models" / "detector.joblib"
 
 #: Excluded from scoring. These are the PaySim generator artefact - see module
 #: docstring. Keeping them would inflate every number the app displays.
@@ -91,10 +98,14 @@ def load_detector():
     """
     import joblib
 
-    if not MODEL_CACHE.exists():
+    # Notebook 05's full cache if this machine has it, otherwise the tracked
+    # export. Both hold the same fitted XGBoost, so local and deployed runs
+    # score identically.
+    path = MODEL_CACHE if MODEL_CACHE.exists() else MODEL_SHIPPED
+    if not path.exists():
         return None, None, None
 
-    _, points, fitted = joblib.load(MODEL_CACHE)
+    _, points, fitted = joblib.load(path)
     # XGBoost was the best artefact-free model by PR-AUC (0.8619, notebook 05).
     # Sorted fallback keeps the choice deterministic if the cache changes shape.
     name = "XGBoost" if "XGBoost" in fitted else sorted(fitted)[0]
