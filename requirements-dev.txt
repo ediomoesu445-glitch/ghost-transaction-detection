@@ -1,0 +1,11 @@
+# Everything needed to rerun the notebooks and the tests, on top of the
+# runtime set. The app itself imports none of these.
+
+-r requirements.txt
+
+pyarrow>=14.0          # parquet in notebooks 02 onward
+imbalanced-learn>=0.11 # resampling comparisons, notebook 03
+matplotlib>=3.7        # figures in src/evaluate.py, imported lazily
+seaborn>=0.13
+jupyter>=1.0
+pytest>=7.0            # src/test_features.py

@@ -1,0 +1,15 @@
+# Runtime dependencies for the Streamlit review app (app.py and src/).
+#
+# Pinned, not lower-bounded. models/detector.joblib is a pickle of a fitted
+# sklearn/xgboost estimator, and those do not reliably unpickle across library
+# versions. A deployed copy must install what the model was fitted with.
+#
+# Development extras (notebooks, plotting, tests) live in requirements-dev.txt.
+
+streamlit==1.62.0
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.0
+xgboost==3.4.1
+shap==0.52.0
+joblib==1.5.3
